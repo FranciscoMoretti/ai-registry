@@ -1,5 +1,7 @@
 # AI Registry
 
+> **Maintenance status** — This project is no longer maintained. The source code remains available for reference.
+
 https://github.com/user-attachments/assets/bfc21467-2d39-47fd-8667-cc359269175d
 
 A model explorer website for AI gateways. Auto-fetches the latest models from Vercel AI Gateway and lets you browse, compare, and filter them.
